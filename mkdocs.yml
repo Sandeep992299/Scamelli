@@ -1,0 +1,13 @@
+site_name: Scamelli — Financial Intelligence & Analytics Engine
+site_description: Engineering wealth. Simulating success. Auditing imaginary empires.
+theme:
+  name: material
+  logo: assets/scamelli.png
+  favicon: assets/scamelli.png
+  palette:
+    scheme: slate
+    primary: amber
+    accent: amber
+nav:
+  - Home: index.md
+  - Methodology & Formulas: methodology.md

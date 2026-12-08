@@ -1,0 +1,14 @@
+transaction_id,timestamp,amount,currency,category,merchant,direction,invoice_id,description
+TXN-10001,2026-01-02,5500.00,USD,salary,Acme Corp Payroll,credit,INV-PAY-01,Monthly salary
+TXN-10002,2026-01-03,1450.00,USD,housing,Skyline Properties,debit,INV-RENT-01,Monthly rent
+TXN-10003,2026-01-05,92.40,USD,groceries,FreshMart,debit,,Weekly groceries
+TXN-10004,2026-01-07,88.15,USD,groceries,FreshMart,debit,,Weekly groceries
+TXN-10005,2026-01-10,104.20,USD,groceries,FreshMart,debit,,Weekly groceries
+TXN-10006,2026-01-12,95.60,USD,groceries,FreshMart,debit,,Weekly groceries
+TXN-10007,2026-01-14,120.00,USD,utilities,City Power,debit,INV-UTIL-01,Electricity bill
+TXN-10008,2026-01-15,120.00,USD,utilities,City Power,debit,INV-UTIL-01,Duplicate utility charge
+TXN-10009,2026-01-18,340.00,USD,dining,Nobu Lounge,debit,,Client dinner
+TXN-10010,2026-01-20,340.00,USD,dining,Nobu Lounge,debit,,Potential duplicate dining charge
+TXN-10011,2026-01-22,2900.00,USD,groceries,Champagne & Caviar Co,debit,,Extreme grocery spike
+TXN-10012,2026-01-25,5000.00,USD,luxury,Apex Charter Jets,debit,,Round thousand luxury transfer
+TXN-10013,2026-01-28,110.00,USD,groceries,FreshMart,debit,,Weekly groceries

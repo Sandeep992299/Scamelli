@@ -1,0 +1,97 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "scamelli"
+version = "0.1.0"
+description = "The Fake Empire Financial Intelligence & Analytics Engine — genuinely useful financial diagnostics, anomaly detection, simulation lab, and the Scamelli Meter™."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+authors = [
+    { name = "Lolan Scamelli & Contributors", email = "empire@scamelli.dev" }
+]
+keywords = [
+    "finance",
+    "analytics",
+    "wealth",
+    "anomaly-detection",
+    "simulation",
+    "monte-carlo",
+    "cli",
+    "scamelli",
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "Intended Audience :: Financial and Insurance Industry",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Office/Business :: Financial",
+    "Topic :: Office/Business :: Financial :: Accounting",
+    "Topic :: Scientific/Engineering :: Information Analysis",
+]
+dependencies = [
+    "pydantic>=2.0.0",
+    "rich>=13.0.0",
+    "click>=8.1.0",
+]
+
+[project.optional-dependencies]
+analytics = [
+    "pandas>=2.0.0",
+    "numpy>=1.24.0",
+    "openpyxl>=3.1.0",
+    "plotly>=5.18.0",
+]
+ai = [
+    "scikit-learn>=1.3.0",
+    "numpy>=1.24.0",
+]
+docs = [
+    "mkdocs>=1.5.0",
+    "mkdocs-material>=9.5.0",
+]
+dev = [
+    "pytest>=8.0.0",
+    "pytest-cov>=5.0.0",
+    "ruff>=0.5.0",
+    "build>=1.0.0",
+]
+all = [
+    "scamelli[analytics,ai]",
+]
+
+[project.scripts]
+scamelli = "scamelli.cli.main:cli"
+
+[project.urls]
+Homepage = "https://github.com/scamelli/scamelli"
+Documentation = "https://scamelli.readthedocs.io"
+Repository = "https://github.com/scamelli/scamelli"
+Issues = "https://github.com/scamelli/scamelli/issues"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+scamelli = ["assets/*.png", "icons/*.png"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra -q"
+
+[tool.ruff]
+target-version = "py310"
+line-length = 100
+src = ["src", "tests"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "W", "UP", "B"]
+ignore = ["E501"]
