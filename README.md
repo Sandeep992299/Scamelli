@@ -106,6 +106,7 @@ print(result.roast(intensity="savage"))
 ## 💻 CLI Commands
 
 ```bash
+scamelli logo                                   # Render scamelli.png as true-color terminal pixel art
 scamelli demo                                   # Lolan Scamelli's imaginary empire demo
 scamelli interactive                            # Interactive wealth & Scamelli Meter assessment
 scamelli status --name "John"                   # Quick empire status

@@ -10,6 +10,7 @@ from rich.panel import Panel
 from rich.prompt import Confirm, FloatPrompt, IntPrompt, Prompt
 
 from scamelli.analytics.analyzer import FinancialAnalyzer
+from scamelli.cli.banner import banner_enabled, print_logo
 from scamelli.cli.dashboard import (
     build_lolan_demo_empire,
     render_analysis_dashboard,
@@ -51,14 +52,23 @@ def _play_cue(ctx: click.Context, effect: str) -> None:
     console.print(f"[bold gold1]{caption}[/bold gold1]")
 
 
-@click.group()
+@click.group(invoke_without_command=True)
 @click.version_option(version="0.1.0", prog_name="scamelli")
 @click.option("--sound/--no-sound", default=True, show_default=True, help="Enable or mute sound effects.")
+@click.option("--banner/--no-banner", default=True, show_default=True, help="Show Scamelli pixel-art terminal banner.")
 @click.pass_context
-def cli(ctx: click.Context, sound: bool) -> None:
+def cli(ctx: click.Context, sound: bool, banner: bool) -> None:
     """👑 SCAMELLI — Financial Intelligence. Questionable Confidence."""
     ctx.ensure_object(dict)
     ctx.obj["sound"] = _sound_engine(sound)
+    show_banner = banner_enabled(banner)
+    ctx.obj["banner"] = show_banner
+    if ctx.invoked_subcommand is None:
+        if show_banner:
+            print_logo(console)
+        console.print(ctx.get_help())
+    elif show_banner and ctx.invoked_subcommand != "logo":
+        print_logo(console)
 
 
 @cli.command()
@@ -361,6 +371,14 @@ def fortune(ctx: click.Context, situation: str, name: str) -> None:
     console.print(Panel(generate_fortune_cookie(), title="🥠 Scamelli Empire Fortune", border_style="gold1"))
     console.print(Panel(generate_excuse(situation), title=f"🎭 Emergency Excuse ({situation})", border_style="cyan"))
     console.print(generate_press_release(ceo_name=name))
+
+
+@cli.command()
+@click.option("--width", type=int, default=30, show_default=True, help="Character width of pixel art.")
+@click.option("--raw", is_flag=True, help="Print pixel art only without neofetch info panel.")
+def logo(width: int, raw: bool) -> None:
+    """Display the Scamelli pixel-art logo in your terminal."""
+    print_logo(console, width=width, neofetch=not raw)
 
 
 @cli.command(name="sound-test")

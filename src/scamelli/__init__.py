@@ -30,6 +30,7 @@ from scamelli.luxury.lifestyle import LuxuryLifestyleAnalyzer
 from scamelli.luxury.mansion import MansionProfile
 from scamelli.luxury.vehicles import PrivateJet, Supercar
 from scamelli.assets import get_logo_bytes, get_logo_data_uri, get_logo_path
+from scamelli.cli.banner import print_logo, render_logo_text
 from scamelli.personality.certificates import (
     format_leaderboard_entry,
     generate_approval_certificate,
@@ -109,4 +110,6 @@ __all__ = [
     "get_logo_bytes",
     "get_logo_data_uri",
     "get_logo_path",
+    "print_logo",
+    "render_logo_text",
 ]

@@ -14,6 +14,7 @@ from scamelli import (
     get_logo_bytes,
     get_logo_data_uri,
     get_logo_path,
+    render_logo_text,
 )
 from scamelli.cli.main import cli
 
@@ -73,3 +74,12 @@ def test_extra_comedy_generators_and_cli() -> None:
     res_sound = runner.invoke(cli, ["--no-sound", "sound-test"])
     assert res_sound.exit_code == 0
     assert "cha_ching" in res_sound.output
+
+    res_logo = runner.invoke(cli, ["--no-sound", "logo"])
+    assert res_logo.exit_code == 0
+    assert "SCAMELLI" in res_logo.output
+    assert "▀" in render_logo_text().plain
+
+    res_root = runner.invoke(cli, ["--no-sound"])
+    assert res_root.exit_code == 0
+    assert "Lolan Scamelli" in res_root.output
