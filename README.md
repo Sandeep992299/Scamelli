@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="scamelli.png" alt="Scamelli Logo" width="220" />
+  <img src="https://raw.githubusercontent.com/Sandeep992299/Scamelli/main/scamelli.png" alt="Scamelli Logo" width="220" />
 </p>
 
 <h1 align="center">👑 SCAMELLI</h1>
@@ -131,4 +131,4 @@ scamelli simulate --monte-carlo                 # ScenarioLab & Monte Carlo CLI
 
 ## 📄 License
 
-MIT License — see [LICENSE](LICENSE).
+MIT License — see [LICENSE](https://github.com/Sandeep992299/Scamelli/blob/main/LICENSE).

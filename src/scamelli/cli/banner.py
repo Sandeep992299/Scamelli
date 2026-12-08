@@ -84,7 +84,7 @@ def print_logo(
 
     info = Text(no_wrap=True)
     info.append("👑 SCAMELLI ", style="bold gold1")
-    info.append("v0.1.0\n", style="bold white")
+    info.append("v0.1.1\n", style="bold white")
     info.append("──────────────────────────────────────\n", style="dim")
     rows = [
         ("CEO", "Lolan Scamelli (Imaginary)"),

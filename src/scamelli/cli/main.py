@@ -54,7 +54,7 @@ def _play_cue(ctx: click.Context, effect: str) -> None:
 
 
 @click.group(invoke_without_command=True)
-@click.version_option(version="0.1.0", prog_name="scamelli")
+@click.version_option(version="0.1.1", prog_name="scamelli")
 @click.option("--sound/--no-sound", default=True, show_default=True, help="Enable or mute sound effects.")
 @click.option("--banner/--no-banner", default=True, show_default=True, help="Show Scamelli pixel-art terminal banner.")
 @click.pass_context
