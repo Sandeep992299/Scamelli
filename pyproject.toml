@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "scamelli"
-version = "0.1.1"
+version = "0.1.2"
 description = "The Fake Empire Financial Intelligence & Analytics Engine — genuinely useful financial diagnostics, anomaly detection, simulation lab, and the Scamelli Meter™."
 readme = "README.md"
 license = { text = "MIT" }
