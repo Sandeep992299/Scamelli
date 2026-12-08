@@ -2,12 +2,13 @@
 
 from __future__ import annotations
 
+import math
 from collections import defaultdict
+from collections.abc import Iterable
 from datetime import date, datetime
 from decimal import Decimal
-import math
 from pathlib import Path
-from typing import Any, Iterable
+from typing import Any
 
 from scamelli.config import AnomalyConfig
 from scamelli.core import TransactionRecord
@@ -276,7 +277,7 @@ class TransactionAuditor:
         scores = model.decision_function(features)
 
         ml_findings: list[Finding] = []
-        for rec, pred, score in zip(records, preds, scores):
+        for rec, pred, score in zip(records, preds, scores, strict=True):
             if pred == -1 and rec.transaction_id not in already_flagged:
                 conf = round(min(0.92, max(0.55, 0.70 - float(score))), 2)
                 ml_findings.append(

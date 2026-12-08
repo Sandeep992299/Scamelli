@@ -4,9 +4,15 @@ from __future__ import annotations
 
 from collections import defaultdict
 from decimal import Decimal
+
 from pydantic import BaseModel, Field
 
-from scamelli.core import CurrencyMismatchError, Money, MonetaryValidationError, validate_currency_code
+from scamelli.core import (
+    CurrencyMismatchError,
+    MonetaryValidationError,
+    Money,
+    validate_currency_code,
+)
 
 
 class CashFlowItem(BaseModel):

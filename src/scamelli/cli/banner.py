@@ -4,7 +4,6 @@ from __future__ import annotations
 
 import base64
 import os
-from pathlib import Path
 import zlib
 
 from rich.console import Console
@@ -38,6 +37,7 @@ def _load_pixel_grid(width: int = 30) -> tuple[int, int, list[int]]:
 
     try:
         from PIL import Image
+
         from scamelli.assets import get_logo_path
 
         im = Image.open(get_logo_path()).convert("L").crop((70, 100, 1180, 1135))

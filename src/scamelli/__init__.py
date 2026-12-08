@@ -6,6 +6,8 @@ Engineering wealth. Simulating success. Auditing imaginary empires.
 from scamelli.analytics.analyzer import AnalysisReport, FinancialAnalyzer
 from scamelli.analytics.health import HealthDiagnosticReport, evaluate_financial_health
 from scamelli.analytics.performance import RealityIndexReport, compute_reality_index
+from scamelli.assets import get_logo_bytes, get_logo_data_uri, get_logo_path
+from scamelli.cli.banner import print_logo, render_logo_text
 from scamelli.config import (
     AnomalyConfig,
     CommunicationMode,
@@ -29,8 +31,6 @@ from scamelli.finance.networth import calculate_business_pnl
 from scamelli.luxury.lifestyle import LuxuryLifestyleAnalyzer
 from scamelli.luxury.mansion import MansionProfile
 from scamelli.luxury.vehicles import PrivateJet, Supercar
-from scamelli.assets import get_logo_bytes, get_logo_data_uri, get_logo_path
-from scamelli.cli.banner import print_logo, render_logo_text
 from scamelli.personality.certificates import (
     format_leaderboard_entry,
     generate_approval_certificate,

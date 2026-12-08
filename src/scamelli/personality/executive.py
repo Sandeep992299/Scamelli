@@ -4,7 +4,6 @@ from __future__ import annotations
 
 from scamelli.config import CommunicationMode
 
-
 _STATEMENTS: dict[str, dict[CommunicationMode, str]] = {
     "low_liquidity": {
         CommunicationMode.PROFESSIONAL: (

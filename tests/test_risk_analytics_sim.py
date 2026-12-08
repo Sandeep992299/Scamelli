@@ -1,9 +1,14 @@
 """Tests for TransactionAuditor, FinancialAnalyzer, and Simulation Lab."""
 
 from pathlib import Path
-import pytest
 
-from scamelli import AnomalyConfig, EmpireSimulator, FinancialAnalyzer, ScenarioLab, TransactionAuditor
+from scamelli import (
+    AnomalyConfig,
+    EmpireSimulator,
+    FinancialAnalyzer,
+    ScenarioLab,
+    TransactionAuditor,
+)
 
 
 def test_transaction_auditor_detects_duplicates_and_spikes() -> None:

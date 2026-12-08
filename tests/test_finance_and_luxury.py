@@ -1,7 +1,6 @@
 """Tests for business P&L, financial ratios, health diagnostics, and luxury simulator."""
 
 from decimal import Decimal
-import pytest
 
 from scamelli import LuxuryLifestyleAnalyzer, calculate_business_pnl, evaluate_financial_health
 from scamelli.luxury import MansionProfile, PrivateJet, Supercar

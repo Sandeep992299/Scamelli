@@ -5,14 +5,13 @@ from __future__ import annotations
 import io
 import math
 import os
-from pathlib import Path
 import platform
 import shutil
 import struct
 import subprocess
 import tempfile
 import wave
-
+from pathlib import Path
 
 SOUND_CAPTIONS: dict[str, str] = {
     "cha_ching": "🔊 *CHA-CHING!* (Imaginary millions incoming)",

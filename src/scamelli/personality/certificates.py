@@ -2,15 +2,15 @@
 
 from __future__ import annotations
 
-from datetime import date
 import hashlib
+from datetime import date
 from typing import Any
 
 from scamelli.personality.meter import ScamelliMeterResult
 
 
 def _membership_id(name: str, score: int) -> str:
-    digest = hashlib.sha256(f"{name.strip().lower()}:{score}".encode("utf-8")).hexdigest()[:6].upper()
+    digest = hashlib.sha256(f"{name.strip().lower()}:{score}".encode()).hexdigest()[:6].upper()
     return f"SCM-2026-{digest}-VIP"
 
 

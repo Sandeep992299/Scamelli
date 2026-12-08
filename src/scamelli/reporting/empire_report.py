@@ -4,6 +4,7 @@ from __future__ import annotations
 
 from pathlib import Path
 from typing import TYPE_CHECKING
+
 from pydantic import BaseModel
 
 from scamelli.analytics.health import HealthDiagnosticReport, evaluate_financial_health
@@ -115,7 +116,7 @@ def build_empire_report(
     )
     credit_status = (
         "DECLINED"
-        if any("credit" in l.name.lower() for l in empire.liabilities.items) and sri.cash_liquidity < 25
+        if any("credit" in liab.name.lower() for liab in empire.liabilities.items) and sri.cash_liquidity < 25
         else "ELEVATED LEVERAGE"
         if debt_ratio > 0.5
         else "MANAGEABLE"

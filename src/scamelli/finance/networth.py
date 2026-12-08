@@ -4,7 +4,8 @@ from __future__ import annotations
 
 from datetime import date
 from decimal import Decimal
-from pydantic import BaseModel, Field
+
+from pydantic import BaseModel
 
 from scamelli.core import CurrencyMismatchError, Money, validate_currency_code
 from scamelli.finance.assets import AssetPortfolio

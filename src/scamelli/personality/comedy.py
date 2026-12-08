@@ -2,10 +2,10 @@
 
 from __future__ import annotations
 
-from datetime import date
 import random
-from pydantic import BaseModel
+from datetime import date
 
+from pydantic import BaseModel
 
 _EXCUSES: dict[str, list[str]] = {
     "creditors": [
@@ -62,7 +62,7 @@ def generate_press_release(
             f"DATE: {today} | LOCATION: DUBAI / MONACO / IMAGINARY HQ",
             "",
             f"  {ceo_name.upper()} ANNOUNCES RECORD-BREAKING CONFIDENCE",
-            f"  DESPITE 'TEMPORARY LIQUIDITY RECONFIGURATION'",
+            "  DESPITE 'TEMPORARY LIQUIDITY RECONFIGURATION'",
             "",
             f"Today, visionary icon {ceo_name} ({scamelli_rank}) reaffirmed the",
             f"empire's bold valuation of {declared_assets} in aspirational assets.",

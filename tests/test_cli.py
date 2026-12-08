@@ -1,6 +1,7 @@
 """CLI integration tests via Click CliRunner."""
 
 from pathlib import Path
+
 from click.testing import CliRunner
 
 from scamelli.cli.main import cli

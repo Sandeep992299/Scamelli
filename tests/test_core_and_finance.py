@@ -1,6 +1,7 @@
 """Tests for core monetary validation, currency safety, and Empire facade."""
 
 from decimal import Decimal
+
 import pytest
 
 from scamelli import (
